@@ -23,15 +23,15 @@ This project was developed as part of the **Infosys Springboard AI Capstone Proj
 
 ## ✨ Features
 
-- 📖 Explain concepts in simple language
-- 🌍 Generate real-life examples
-- ❓ Create AI-generated quizzes
-- ✅ Evaluate learner answers with feedback
-- 🎯 Full guided learning sessions
-- 💬 Answer topic-related questions
-- 🎨 Modern and responsive Streamlit interface
-- 🔒 Secure Gemini API integration
-- ☁️ Public deployment using ngrok
+-  Explain concepts in simple language
+-  Generate real-life examples
+-  Create AI-generated quizzes
+-  Evaluate learner answers with feedback
+-  Full guided learning sessions
+-  Answer topic-related questions
+-  Modern and responsive Streamlit interface
+-  Secure Gemini API integration
+-  Public deployment using ngrok
 
 ---
 
@@ -100,51 +100,8 @@ The application will open in your default browser.
 
 ---
 
-## 📚 Learning Activities
-
-The AI Learning Buddy supports the following learning modes:
-
-- Explain Concept
-- Real-Life Example
-- Generate Quiz
-- Evaluate My Answer
-- Full Learning Session
-- Ask Anything (Topic Related)
-
 ---
 
-## 📸 Sample Workflow
-
-1. Enter a learning topic.
-2. Select a learning activity.
-3. Enter your question (optional for some activities).
-4. Click **Generate Response**.
-5. Receive an AI-generated response.
-
----
-
-## 🎯 Default Topic
-
-The default topic used for the capstone project is:
-
-**Linear Regression**
-
-However, users may explore other educational topics using the topic input field.
-
----
-
-## 📦 Project Deliverables
-
-This project includes:
-
-- AI Buddy Persona
-- Reusable Prompt Templates
-- Sample Learning Conversation
-- AI-Generated Quiz
-- Reflection on AI Limitations
-- Public Streamlit Deployment
-
----
 
 ## 🔐 API Security
 
@@ -153,15 +110,6 @@ This application uses the Google Gemini API.
 For security reasons, API keys should never be hardcoded inside the source code. Instead, use environment variables.
 
 ---
-
-
-## 👩‍💻 Author
-
-**Eshani Banik**
-
-B.Tech Computer Science & Engineering (AI & ML)
-
-Infosys Springboard AI Capstone Project
 
 ---
 
