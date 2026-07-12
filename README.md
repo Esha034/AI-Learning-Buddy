@@ -8,7 +8,7 @@ An AI-powered educational web application built using **Python, Streamlit, and G
 
 The application can be accessed using the deployment link below:
 
-[Click Here](https://phoniness-precision-dropper.ngrok-free.dev/)
+[Click Here](https://smart-learning-buddy.streamlit.app/)
 
 Note:** The ngrok URL is temporary and changes whenever the Colab session is restarted.
 ## 📌 Project Overview
