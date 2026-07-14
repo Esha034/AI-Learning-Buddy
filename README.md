@@ -10,7 +10,6 @@ The application can be accessed using the deployment link below:
 
 [Click Here](https://smart-learning-buddy.streamlit.app/)
 
-Note:** The ngrok URL is temporary and changes whenever the Colab session is restarted.
 ## 📌 Project Overview
 
 AI Learning Buddy is an intelligent tutoring application designed to make learning simple, engaging, and interactive. The application uses Google's Gemini AI model to provide beginner-friendly explanations and personalized learning support for a selected topic.
